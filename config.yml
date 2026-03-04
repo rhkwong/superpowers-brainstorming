@@ -1,0 +1,18 @@
+name: superpowers-brainstorming
+version: 1.0.0
+description: Structured collaborative brainstorming to turn ideas into approved designs before implementation
+files:
+  - path: files/QUICK_REFERENCE.md
+    dest: .claude/docs/superpowers-brainstorming/QUICK_REFERENCE.md
+  - path: files/WORKFLOW.md
+    dest: .claude/docs/superpowers-brainstorming/WORKFLOW.md
+instructions:
+  - targets:
+      claude: CLAUDE.md
+      cursor: .cursorrules
+      copilot: .github/copilot-instructions.md
+      default: AGENTS.md
+    content: |
+      ## Brainstorming
+
+      Before any creative work — creating features, building components, or modifying behavior — follow the brainstorming workflow: explore context, ask clarifying questions one at a time, propose 2-3 approaches, present the design for approval, then hand off to planning. See `.claude/docs/superpowers-brainstorming/QUICK_REFERENCE.md` for the checklist and decision tables.

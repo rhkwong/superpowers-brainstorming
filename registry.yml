@@ -1,0 +1,28 @@
+author: obra
+license: MIT
+category: planning
+stability: beta
+tags: [brainstorming, design, planning, requirements, workflow]
+agents: [claude, cursor, windsurf, copilot]
+languages: [any]
+min_symposia_version: ">=0.5.0"
+
+when_to_use: starting any new feature, building components, exploring requirements before coding, turning vague ideas into concrete designs
+not_when: purely mechanical changes with no design decisions, hotfixes where the solution is already known
+
+scenarios:
+  - User wants to add a new feature but the requirements are unclear
+  - Agent is about to write code for a task that hasn't been designed yet
+  - Team needs to explore multiple approaches before committing to one
+  - A "simple" task turns out to have hidden complexity or ambiguity
+
+problems:
+  - Agents jump straight to implementation without understanding requirements
+  - Unexamined assumptions cause wasted work and rework
+  - Only one approach is considered when multiple trade-offs exist
+  - Design decisions are undocumented and later forgotten or disputed
+
+depends_on: [superpowers-plan-writing]
+complements: []
+conflicts_with: []
+supersedes: null
